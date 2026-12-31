@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taxi time in New York</title>
+<meta name="theme-color" content="#ffc700">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1 data-t="head"></h1><nav><button data-lang="en">EN</button><button data-lang="ru">RU</button><button data-lang="uz">UZ</button></nav></header>
+<section class="map">
+  <svg id="map" role="img" data-aria="tap" preserveAspectRatio="xMidYMid slice"><g id="zones"></g><g id="route"></g></svg>
+  <p id="tap"></p><button id="zoom" type="button"></button>
+</section>
+<main>
+  <section class="meter" aria-live="polite"><p id="minutes"></p><p id="range"></p></section>
+  <form id="form">
+    <label class="stop"><i class="a">A</i><select name="start"></select></label>
+    <label class="stop"><i class="b">B</i><select name="end"></select></label>
+    <div id="days"></div>
+    <label class="time"><output></output><input type="range" name="hour" min="0" max="23.5" step="0.5" value="17"></label>
+    <svg id="day" viewBox="0 0 240 44" preserveAspectRatio="none" aria-hidden="true"></svg>
+  </form>
+  <footer><p data-t="line"></p><button id="more" data-t="more"></button></footer>
+</main>
+<dialog id="details"><div>
+  <button class="x" data-close data-aria="close">×</button>
+  <h2 data-t="more"></h2><div id="notes"></div>
+  <p class="by">Jamshid Erkinov · <a href="https://jamshidbek-ml.work/">jamshidbek-ml.work</a></p>
+</div></dialog>
+<script src="text.js"></script><script src="i18n.js"></script><script src="app.js"></script>
+</body>
+</html>
