@@ -1,0 +1,2 @@
+# LightGBM cannot read a model with Windows line endings
+model/*.txt text eol=lf
